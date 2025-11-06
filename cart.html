@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - FoodiesHub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cart.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🍔 FoodiesHub</div>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="checkout.html" class="btn">Proceed to Checkout</a>
+    </nav>
+  </header>
+
+  <section class="cart-page">
+    <h2>🛒 Your Cart</h2>
+    <table id="cartTable">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+          <th>Remove</th>
+        </tr>
+      </thead>
+      <tbody id="cartItems">
+        <!-- Filled by cart.js -->
+      </tbody>
+    </table>
+    <div class="cart-summary">
+      <h3>Grand Total: ₹<span id="grandTotal">0</span></h3>
+      <a href="checkout.html" class="btn">Checkout</a>
+    </div>
+  </section>
+</body>
+</html>

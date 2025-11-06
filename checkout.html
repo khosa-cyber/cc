@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - FoodiesHub</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="checkout.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🍔 FoodiesHub</div>
+    <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="cart.html">🛒 Cart</a>
+    </nav>
+  </header>
+
+  <section class="checkout-page">
+    <h2>💳 Checkout</h2>
+    <div class="checkout-container">
+      <form id="checkoutForm">
+        <h3>Customer Details</h3>
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="text" id="phone" placeholder="Phone Number" required>
+        <textarea id="address" placeholder="Delivery Address" required></textarea>
+        
+        <h3>Payment Method</h3>
+        <label><input type="radio" name="payment" value="COD" checked> Cash on Delivery</label><br>
+        <label><input type="radio" name="payment" value="Card"> Debit/Credit Card</label><br>
+        <label><input type="radio" name="payment" value="UPI"> UPI / Wallet</label><br>
+
+        <button type="submit" class="btn">Place Order</button>
+      </form>
+
+      <div class="order-summary">
+        <h3>🧾 Order Summary</h3>
+        <ul id="summaryItems"></ul>
+        <h3>Total: ₹<span id="summaryTotal">0</span></h3>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
