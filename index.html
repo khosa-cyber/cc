@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodiesHub - Online Food Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🍔 FoodiesHub</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Menu</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="cart-btn" onclick="openCart()">🛒 Cart <span id="cart-count">0</span></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Delicious Food Delivered To You</h1>
+      <p>Fresh, Fast & Affordable. Order your favorite meals now!</p>
+      <a href="#products" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- Search -->
+  <section class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search for dishes..." onkeyup="searchProducts()">
+  </section>
+
+  <!-- Categories -->
+  <section class="categories" id="categories">
+    <h2>🍴 Categories</h2>
+    <div class="category-container">
+      <div class="category-card">🍕 Pizza</div>
+      <div class="category-card">🍔 Burgers</div>
+      <div class="category-card">🥗 Salads</div>
+      <div class="category-card">🍣 Sushi</div>
+      <div class="category-card">🥤 Drinks</div>
+      <div class="category-card">🍩 Desserts</div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products" id="products">
+    <h2>🔥 Featured Dishes</h2>
+    <div class="product-container" id="product-list">
+      <!-- Products will be added dynamically by script.js -->
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <h2>💬 What Our Customers Say</h2>
+    <div class="testimonial-container">
+      <div class="testimonial">"Amazing service and the food is always fresh!" - Parteek</div>
+      <div class="testimonial">"I love the fast delivery. Highly recommend!" - gogi</div>
+      <div class="testimonial">"Best pizza in town. My family’s favorite!" - simran</div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>📩 Subscribe for Updates</h2>
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>© 2025 FoodiesHub. All rights reserved.</p>
+    <p>📍 Ludhiana | 📞 +91 98765 43210 | ✉️ support@foodieshub.com</p>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p>Total: ₹<span id="cart-total">0</span></p>
+      <button onclick="checkout()">Checkout</button>
+      <button onclick="closeCart()">Close</button>
+    </div>
+  </div>
+
+</body>
+</html>
